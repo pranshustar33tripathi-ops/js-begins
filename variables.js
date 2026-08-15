@@ -12,3 +12,5 @@ console.log(age)
 //Use const when the value u want should not be changed later.
 const country = "Russia";
 console.log(country);
+
+
