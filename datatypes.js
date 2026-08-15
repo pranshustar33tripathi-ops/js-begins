@@ -13,3 +13,12 @@ console.log(typeof futureJob);
 console.log(typeof selectuser);
 console.log(typeof hugenum);
 console.log(typeof uniqueid);
+
+//String
+let firstname = "Bruce";
+let lastname = " Wayne";
+let age1 = 34;
+let country = 'Nepal';
+
+console.log (firstname + " " + lastname)
+console.log(`My name is ${firstname} ${lastname}, I will be ${age1+1} next year and i am from ${country}`)
