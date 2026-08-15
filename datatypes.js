@@ -22,3 +22,7 @@ let country = 'Nepal';
 
 console.log (firstname + " " + lastname)
 console.log(`My name is ${firstname} ${lastname}, I will be ${age1+1} next year and i am from ${country}`)
+
+let collageid = 102021;
+console.log(String(collageid));
+console.log(typeof String(collageid));
