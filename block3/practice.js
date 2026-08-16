@@ -86,3 +86,27 @@ let totalValue = products1.reduce((total,product)=>{
     return total + (product.price,product.quantity);
 },0);
 console.log(totalValue);
+
+// 8 - get expensive products
+let products2 = [
+    { name: "Mouse", price: 1000 },
+    { name: "Keyboard", price: 2500 },
+    { name: "Monitor", price: 15000 },
+    { name: "Headphones", price: 4000 }
+];
+
+let expensiveProducts = products2.filter((product)=>{
+    return product.price > 3000;
+});
+console.log(expensiveProducts);
+
+//9 - find the highest number...
+let numbers5 = [12, 45, 7, 89, 34, 56];
+highestNum = numbers5.reduce((count, number)=>{
+    if(count > number){
+        return count;
+    } else{
+        return number;
+    }
+},0);
+console.log(highestNum);
